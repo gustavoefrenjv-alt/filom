@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">filom</string>
+    <string name="paleta">paleta de colores</string>
+    <string name="seleccione_color">seleccione color</string>
+    <string name="aplicar">aplicar color</string>
+    <string name="agregar">agregar color</string>
+    <string name="aplica">aplica color</string>
+    <string name="agrega">agrega color</string>
+    <string name="lista">lista de colores</string>
+    <string name="integrar">agrega</string>
+    <string name="cancela">cancelar</string>
+    <string name="color">nombre</string>
+    <string name="hexa">hexadecimal</string>
+</resources>
